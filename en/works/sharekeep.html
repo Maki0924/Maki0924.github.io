@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShareKeep — Komei Maki</title>
+<meta name="description" content="A matching app where neighbors receive redelivery parcels for you. GDGoC Award at 58 Hackathon (June 2026).">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ja" href="../../works/sharekeep.html">
+<script>
+  try { var t = localStorage.getItem('theme'); } catch (e) {}
+  if (!t) t = 'light';
+  document.documentElement.dataset.theme = t;
+</script>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="page">
+
+<p class="lang"><button class="theme" type="button">Dark</button><a href="../../works/sharekeep.html">日本語</a></p>
+
+<p class="back"><a href="../index.html#activities">← Back to top</a></p>
+
+<h1>ShareKeep</h1>
+<p class="meta">June 2026　58 Hackathon　GDGoC Award　Team of five</p>
+
+<figure>
+<img src="../../assets/works/sharekeep-logo.jpg" alt="ShareKeep logo" loading="lazy">
+<figcaption>The logo. The tagline means "Keep it nearby, be kind to the planet."</figcaption>
+</figure>
+
+<h2>Overview</h2>
+<p>
+ShareKeep is a matching app that lets a neighbor receive a parcel for you when you are not home.
+A trusted person nearby (an "agent") keeps the parcel for a while, and the handover is checked with QR codes.
+We built it as a team of five at 58 Hackathon, where the theme was CSV (Creating Shared Value).
+</p>
+
+<h2>Background</h2>
+<p>
+Redelivery costs time for the recipient, labor and fuel for delivery companies, and adds CO2 emissions.
+Some homes have no delivery box, and some areas have no pickup point nearby.
+So we thought of asking people in the same building or neighborhood, such as remote workers, seniors, and local shops, to act as agents.
+</p>
+
+<figure>
+<img class="tall" src="../../assets/works/sharekeep-app.jpg" alt="ShareKeep home screen" loading="lazy">
+<figcaption>Home screen. You can switch between recipient mode and agent mode.</figcaption>
+</figure>
+
+<h2>What I did</h2>
+<p>
+I made the most commits on the team, mostly on the backend and data side.
+</p>
+<ul>
+  <li>The recommendation API that suggests agents: features for the GBM model, filters that drop unsuitable candidates and show why, and labels for the candidate cards</li>
+  <li>Database work: new spot attributes, extending the candidate query function, cleaning up migrations and setting rules for them, and security fixes</li>
+  <li>The delivery driver screens, and live tracking of the driver's position (with dummy coordinates)</li>
+  <li>An append-only audit log that cannot be rewritten later, and a screen to check it</li>
+  <li>Fixing how the recipient, driver, and agent screens connect. I moved the demo data into the real database so the three roles could run on separate devices</li>
+  <li>The requirements document</li>
+</ul>
+
+<h2>Highlights</h2>
+<ul>
+  <li>The handover uses two QR scans: one from driver to agent, and one from agent to recipient.</li>
+  <li>Each of the three roles (recipient, agent, driver) has its own screens.</li>
+  <li>A character such as a tree grows as you receive parcels for others, so helping cut CO2 feels a bit like a game.</li>
+  <li>The recommendations show why someone was suggested and why others were left out.</li>
+</ul>
+
+<h2>Tech stack</h2>
+<p>
+Expo / React Native / Supabase (Auth, Database, Edge Functions, Realtime, Storage, PostGIS) / Three.js / Python (recommendation API with a GBM model)
+</p>
+
+<h2>Looking back</h2>
+<p>
+Two of us had never used React Native or Expo, almost none of us had used Supabase, and nobody had built a recommendation API before.
+With five people, migrations sometimes clashed and screens handled data in slightly different ways, so we set some rules partway through and cleaned things up.
+</p>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="https://github.com/0ch1a1/58hack2026-6_TeamKouka">GitHub (team repository)</a></li>
+  <li><a href="https://topaz.dev/projects/026660816091e17c20b9">Topa'z</a></li>
+  <li><a href="https://58hackathon.connpass.com/event/388565/">58 Hackathon (event page)</a></li>
+</ul>
+
+<hr>
+<p class="note"><a href="../index.html#activities">← Back to top</a></p>
+
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

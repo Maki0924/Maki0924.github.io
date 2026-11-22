@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MGDA — Komei Maki</title>
+<meta name="description" content="A tool that builds graphs from CSV table data and runs clustering and centrality analysis automatically. Made at 58 Hackathon.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ja" href="../../works/mgda.html">
+<script>
+  try { var t = localStorage.getItem('theme'); } catch (e) {}
+  if (!t) t = 'light';
+  document.documentElement.dataset.theme = t;
+</script>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="page">
+
+<p class="lang"><button class="theme" type="button">Dark</button><a href="../../works/mgda.html">日本語</a></p>
+
+<p class="back"><a href="../index.html#activities">← Back to top</a></p>
+
+<h1>MGDA (Market Graph Diagnosis AI)</h1>
+<p class="meta">Feb 2026　58 Hackathon　Studist Award　Solo entry</p>
+
+<figure>
+<img src="../../assets/works/mgda-graph.jpg" alt="MGDA graph view" loading="lazy">
+<figcaption>The graph view. You can change the display settings while looking at it.</figcaption>
+</figure>
+
+<h2>Overview</h2>
+<p>
+A tool that turns a table into a graph and analyzes it automatically.
+You upload customer-product purchase data as CSV, and it builds co-occurrence graphs (product-product and customer-customer), then runs clustering and centrality analysis.
+The goal was to make generating and analyzing graph data easy.
+</p>
+
+<h2>What I did</h2>
+<p>Since it was a solo entry, everything from design to deployment. The app flow is:</p>
+<ul>
+  <li>Home: create analysis tasks and see the history</li>
+  <li>Upload: upload a CSV and map the columns</li>
+  <li>Graph: view and download the graph, check its features</li>
+  <li>Analysis: check the analysis results</li>
+  <li>Review: have AI (GPT-5-nano) evaluate the results</li>
+</ul>
+
+<figure>
+<img src="../../assets/works/mgda-upload.jpg" alt="Dataset import and column mapping screen" loading="lazy">
+<figcaption>Importing a CSV and choosing the customer and product columns.</figcaption>
+</figure>
+
+<h2>Highlights</h2>
+<ul>
+  <li>Readable graphs. Drawing is done with Sigma.js and Graphology, which gives a look I probably couldn't get with matplotlib.</li>
+  <li>I used my own research when choosing the clustering and analysis methods: Leiden for community detection, degree centrality for hubs, and betweenness centrality for bridges.</li>
+  <li>Deployed on AWS.</li>
+</ul>
+
+<figure>
+<img src="../../assets/works/mgda-analysis.jpg" alt="Analysis dashboard screen" loading="lazy">
+<figcaption>The analysis dashboard, showing nodes, edges, density, communities and so on.</figcaption>
+</figure>
+
+<h2>Tech stack</h2>
+<p>
+Next.js / React / TypeScript / Zustand / Sigma.js / Graphology<br>
+FastAPI / Polars / python-igraph / leidenalg / scikit-learn / SciPy<br>
+OpenAI API (GPT-5-nano)<br>
+Docker / GitHub Actions / AWS (ECR, EC2, DynamoDB, S3)
+</p>
+
+<h2>Looking back</h2>
+<p>
+Figuring out how to feed the data to GPT-5-nano was a pain. I kept the analysis light for speed, so there is room to improve, for example by adding a thinking mode.
+Working alone felt a bit lonely, but it was a good first hackathon.
+</p>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="https://github.com/Maki0924/market-graph-diagnosis-ai">GitHub</a></li>
+  <li><a href="https://topaz.dev/projects/22b06280a2adab88bb00">Topa'z</a></li>
+  <li><a href="https://58hackathon.connpass.com/event/375494/">58 Hackathon (connpass)</a></li>
+</ul>
+
+<hr>
+<p class="note"><a href="../index.html#activities">← Back to top</a></p>
+
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

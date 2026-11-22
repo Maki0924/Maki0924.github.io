@@ -1,0 +1,74 @@
+  :root {
+    --bg: #d9c9a9; --page: #fbf6ec; --text: #2f2a22; --line: #cbb894; --muted: #7c705d; --accent: #7a4b25;
+    color-scheme: light;
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1b19; --page: #262421; --text: #e6e2d9; --line: #3a3733; --muted: #9a958c; --accent: #c9a86a;
+    color-scheme: dark;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+    line-height: 1.9;
+    line-break: strict;
+    overflow-wrap: anywhere;
+  }
+  .page {
+    max-width: 38em;
+    margin: 2em auto;
+    padding: 2em 1.5em 3em;
+    background: var(--page);
+    border: 1px solid var(--line);
+  }
+  @media (max-width: 600px) {
+    .page { margin: 0; border: none; }
+    .page .photo { width: 84px; margin-left: 0.8em; }
+    .intro { clear: both; }
+  }
+  .lang { text-align: right; font-size: 0.9em; margin: 0 0 1em; }
+  .lang a, .lang button { display: inline-block; font: inherit; text-decoration: none; color: var(--accent); background: none;
+    border: 1px solid var(--line); padding: 0.3em 1em; margin-left: 0.4em; cursor: pointer; }
+  .photo { float: right; width: 120px; height: auto; margin: 0 0 1em 1em; border: 1px solid var(--line); padding: 4px; background: var(--page); }
+  h1 { font-size: 1.5em; font-weight: normal; margin: 0; }
+  h1 .yomi { font-size: 0.6em; color: var(--muted); margin-left: 0.4em; }
+  .sub { color: var(--muted); margin-top: 0.2em; }
+  nav { clear: both; margin: 1.5em 0 0; font-size: 0.95em; }
+  nav a { margin-right: 0.8em; }
+  h2 { font-size: 1.05em; margin: 2.5em 0 0.6em; }
+  h2::before { content: "■ "; color: var(--accent); font-size: 0.8em; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; }
+  td { vertical-align: top; padding: 0.15em 1em 0.15em 0; }
+  td:first-child { color: var(--muted); white-space: nowrap; }
+  .note { color: var(--muted); font-size: 0.9em; }
+  details.more { margin: 0 0 1em; }
+  details.more > summary { display: inline-block; cursor: pointer; color: var(--accent); font-size: 0.9em; list-style: none; }
+  details.more > summary::-webkit-details-marker { display: none; }
+  details.more > summary::before { content: "▸ "; }
+  details.more[open] > summary::before { content: "▾ "; }
+  details.more .close, details.more[open] .open { display: none; }
+  details.more[open] .close { display: inline; }
+  details.more > p:first-of-type { margin-top: 0.6em; }
+  p:has(> b.item) { margin-top: 2.6em; }
+  h2 + p:has(> b.item) { margin-top: 0; }
+  b.item::before { content: "●"; color: var(--accent); font-size: 0.7em; margin-right: 0.5em; vertical-align: 0.15em; }
+  .nw { white-space: nowrap; }
+  hr { border: none; border-top: 1px dashed var(--line); margin: 2.5em 0 1em; }
+
+  /* English pages */
+  html[lang="en"] body { font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", serif; line-height: 1.75; line-break: auto; }
+
+
+  .more-link { font-size: 0.9em; }
+
+  /* Work detail pages */
+  .back { font-size: 0.9em; margin: 0 0 1.5em; }
+  .meta { color: var(--muted); font-size: 0.9em; margin-top: 0.2em; }
+  figure { margin: 1.5em 0; }
+  figure img { display: block; max-width: 100%; height: auto; box-sizing: border-box; border: 1px solid var(--line); padding: 4px; background: var(--page); }
+  figure img.tall { max-width: 260px; }
+  figcaption { color: var(--muted); font-size: 0.85em; margin-top: 0.4em; }
+  ul { padding-left: 1.3em; }
+  li { margin: 0.2em 0; }

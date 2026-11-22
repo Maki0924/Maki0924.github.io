@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MGDA — 牧 幸芽 のページ</title>
+<meta name="description" content="CSVのテーブルデータからグラフを作って、クラスタリングや中心性分析までを自動で行うツール。58ハッカソンで作りました。">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="../en/works/mgda.html">
+<script>
+  try { var t = localStorage.getItem('theme'); } catch (e) {}
+  if (!t) t = 'light';
+  document.documentElement.dataset.theme = t;
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="page">
+
+<p class="lang"><button class="theme" type="button">Dark</button><a href="../en/works/mgda.html">English</a></p>
+
+<p class="back"><a href="../index.html#activities">← トップに戻る</a></p>
+
+<h1>MGDA（Market Graph Diagnosis AI）</h1>
+<p class="meta">2026年2月　58ハッカソン　スタディスト賞　個人参加</p>
+
+<figure>
+<img src="../assets/works/mgda-graph.jpg" alt="MGDAのグラフ表示画面" loading="lazy">
+<figcaption>グラフ画面。表示の設定を変えながら見られます。</figcaption>
+</figure>
+
+<h2>概要</h2>
+<p>
+テーブルから自動でグラフを作って分析するツールです。
+顧客と商品の購買データ（CSV）を入れると、商品どうし・顧客どうしの共起グラフを作り、クラスタリングや中心性の分析をします。
+グラフデータの生成と分析を手軽にできるようにするのが狙いです。
+</p>
+
+<h2>担当したこと</h2>
+<p>個人参加なので、設計からデプロイまで全部です。流れは次のようになっています。</p>
+<ul>
+  <li>Home：分析タスクの作成と履歴</li>
+  <li>Upload：CSVのアップロードと列の対応づけ</li>
+  <li>Graph：グラフの可視化、ダウンロード、特徴の確認</li>
+  <li>Analysis：分析結果の確認</li>
+  <li>Review：分析結果をAI（GPT-5-nano）で評価</li>
+</ul>
+
+<figure>
+<img src="../assets/works/mgda-upload.jpg" alt="データセットの取り込みと列マッピングの画面" loading="lazy">
+<figcaption>CSVを取り込んで、顧客・商品の列を指定する画面。</figcaption>
+</figure>
+
+<h2>工夫した点</h2>
+<ul>
+  <li>グラフを見やすくしたこと。Sigma.js と Graphology で描画していて、matplotlib ではたぶんできない見た目になっています。</li>
+  <li>クラスタリングや分析手法の選び方に、自分の研究を活かしました。コミュニティ検出は Leiden、ハブは次数中心性、ブリッジは媒介中心性で出しています。</li>
+  <li>AWS にデプロイしました。</li>
+</ul>
+
+<figure>
+<img src="../assets/works/mgda-analysis.jpg" alt="分析ダッシュボードの画面" loading="lazy">
+<figcaption>分析ダッシュボード。ノード数・エッジ数・密度・コミュニティ数などを表示します。</figcaption>
+</figure>
+
+<h2>使用技術</h2>
+<p>
+Next.js / React / TypeScript / Zustand / Sigma.js / Graphology<br>
+FastAPI / Polars / python-igraph / leidenalg / scikit-learn / SciPy<br>
+OpenAI API（GPT-5-nano）<br>
+Docker / GitHub Actions / AWS（ECR, EC2, DynamoDB, S3）
+</p>
+
+<h2>振り返り</h2>
+<p>
+GPT-5-nanoにどうデータを渡すかが面倒でした。速度を優先して軽めの分析にしたので、Thinkingモードを入れるなど改善の余地があります。
+ソロで心細かったですが、初ハッカソンとして良い経験になりました。
+</p>
+
+<h2>リンク</h2>
+<ul>
+  <li><a href="https://github.com/Maki0924/market-graph-diagnosis-ai">GitHub</a></li>
+  <li><a href="https://topaz.dev/projects/22b06280a2adab88bb00">Topa'z</a></li>
+  <li><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン（connpass）</a></li>
+</ul>
+
+<hr>
+<p class="note"><a href="../index.html#activities">← トップに戻る</a></p>
+
+</div>
+<script src="../assets/site.js"></script>
+<script type="module" src="../assets/budoux.js"></script>
+</body>
+</html>

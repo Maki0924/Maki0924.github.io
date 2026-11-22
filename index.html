@@ -15,66 +15,7 @@
   if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
-<style>
-  :root {
-    --bg: #d9c9a9; --page: #fbf6ec; --text: #2f2a22; --line: #cbb894; --muted: #7c705d; --accent: #7a4b25;
-    color-scheme: light;
-  }
-  :root[data-theme="dark"] {
-    --bg: #1c1b19; --page: #262421; --text: #e6e2d9; --line: #3a3733; --muted: #9a958c; --accent: #c9a86a;
-    color-scheme: dark;
-  }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
-    line-height: 1.9;
-    line-break: strict;
-    overflow-wrap: anywhere;
-  }
-  .page {
-    max-width: 38em;
-    margin: 2em auto;
-    padding: 2em 1.5em 3em;
-    background: var(--page);
-    border: 1px solid var(--line);
-  }
-  @media (max-width: 600px) {
-    .page { margin: 0; border: none; }
-    .page .photo { width: 84px; margin-left: 0.8em; }
-    .intro { clear: both; }
-  }
-  .lang { text-align: right; font-size: 0.9em; margin: 0 0 1em; }
-  .lang a, .lang button { display: inline-block; font: inherit; text-decoration: none; color: var(--accent); background: none;
-    border: 1px solid var(--line); padding: 0.3em 1em; margin-left: 0.4em; cursor: pointer; }
-  .photo { float: right; width: 120px; height: auto; margin: 0 0 1em 1em; border: 1px solid var(--line); padding: 4px; background: var(--page); }
-  h1 { font-size: 1.5em; font-weight: normal; margin: 0; }
-  h1 .yomi { font-size: 0.6em; color: var(--muted); margin-left: 0.4em; }
-  .sub { color: var(--muted); margin-top: 0.2em; }
-  nav { clear: both; margin: 1.5em 0 0; font-size: 0.95em; }
-  nav a { margin-right: 0.8em; }
-  h2 { font-size: 1.05em; margin: 2.5em 0 0.6em; }
-  h2::before { content: "■ "; color: var(--accent); font-size: 0.8em; }
-  a { color: var(--accent); }
-  table { border-collapse: collapse; }
-  td { vertical-align: top; padding: 0.15em 1em 0.15em 0; }
-  td:first-child { color: var(--muted); white-space: nowrap; }
-  .note { color: var(--muted); font-size: 0.9em; }
-  details.more { margin: 0 0 1em; }
-  details.more > summary { display: inline-block; cursor: pointer; color: var(--accent); font-size: 0.9em; list-style: none; }
-  details.more > summary::-webkit-details-marker { display: none; }
-  details.more > summary::before { content: "▸ "; }
-  details.more[open] > summary::before { content: "▾ "; }
-  details.more .close, details.more[open] .open { display: none; }
-  details.more[open] .close { display: inline; }
-  details.more > p:first-of-type { margin-top: 0.6em; }
-  p:has(> b.item) { margin-top: 2.6em; }
-  h2 + p:has(> b.item) { margin-top: 0; }
-  b.item::before { content: "●"; color: var(--accent); font-size: 0.7em; margin-right: 0.5em; vertical-align: 0.15em; }
-  .nw { white-space: nowrap; }
-  hr { border: none; border-top: 1px dashed var(--line); margin: 2.5em 0 1em; }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
@@ -180,8 +121,8 @@ Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認さ
 <table>
   <tr><td>2026.11</td><td><a href="https://58hackathon.connpass.com/event/405339/">58ハッカソン</a>　出場予定</td></tr>
   <tr><td>2026.08</td><td><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a>　出場</td></tr>
-  <tr><td>2026.06</td><td><a href="https://58hackathon.connpass.com/event/388565/">58ハッカソン</a>　GDGoC賞<br>作品：<a href="https://topaz.dev/projects/026660816091e17c20b9">ShareKeep</a> — 再配達になる荷物を、近所の人が代わりに受け取るマッチングアプリ（5人チーム）</td></tr>
-  <tr><td>2026.02</td><td><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン</a>　スタディスト賞<br>作品：<a href="https://topaz.dev/projects/22b06280a2adab88bb00">MGDA</a> — テーブルデータからグラフ化・分析までを自動で行うツール（個人参加）</td></tr>
+  <tr><td>2026.06</td><td><a href="https://58hackathon.connpass.com/event/388565/">58ハッカソン</a>　GDGoC賞<br>作品：ShareKeep — 再配達になる荷物を、近所の人が代わりに受け取るマッチングアプリ（5人チーム）　<a href="works/sharekeep.html">→ 作品詳細はこちら</a></td></tr>
+  <tr><td>2026.02</td><td><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン</a>　スタディスト賞<br>作品：MGDA — テーブルデータからグラフ化・分析までを自動で行うツール（個人参加）　<a href="works/mgda.html">→ 作品詳細はこちら</a></td></tr>
 </table>
 
 <p>
@@ -200,54 +141,7 @@ Python / SQL / OpenAI API / NetworkX
 <p class="note">最終更新 2026.11.23</p>
 
 </div>
-<script>
-  var btn = document.querySelector('.theme');
-  function label() { btn.textContent = document.documentElement.dataset.theme === 'dark' ? 'Light' : 'Dark'; }
-  label();
-  btn.onclick = function () {
-    var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = t;
-    try { localStorage.setItem('theme', t); } catch (e) {}
-    label();
-  };
-  document.querySelectorAll('.page p, .page td, .page h1, .page summary').forEach(function (el) {
-    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function (n) {
-      var re = /[（(][^（）()]{1,16}[）)]/g, text = n.nodeValue, m, last = 0, frag = document.createDocumentFragment();
-      while ((m = re.exec(text))) {
-        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
-        var span = document.createElement('span');
-        span.className = 'nw';
-        span.textContent = m[0];
-        frag.appendChild(span);
-        last = m.index + m[0].length;
-      }
-      if (last === 0) return;
-      frag.appendChild(document.createTextNode(text.slice(last)));
-      n.parentNode.replaceChild(frag, n);
-    });
-  });
-</script>
-<script type="module">
-  import { Parser } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/parser.js';
-  import { model } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/data/models/ja.js';
-  var parser = new Parser(model);
-  document.querySelectorAll('.page p, .page td, .page h1, .page h2, .page summary').forEach(function (el) {
-    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function (n) {
-      if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.nodeValue)) {
-        var out = [];
-        parser.parse(n.nodeValue).forEach(function (c) {
-          if (out.length && /[0-9０-９]$/.test(out[out.length - 1]) && /^[0-9０-９]/.test(c)) out[out.length - 1] += c;
-          else out.push(c);
-        });
-        n.nodeValue = out.join('\u200b');
-      }
-    });
-    el.style.wordBreak = 'keep-all';
-  });
-</script>
+<script src="assets/site.js"></script>
+<script type="module" src="assets/budoux.js"></script>
 </body>
 </html>
