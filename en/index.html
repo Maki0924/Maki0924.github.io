@@ -8,139 +8,199 @@
 <meta property="og:title" content="Komei Maki">
 <meta property="og:description" content="Graph machine learning research, work experience, Kaggle and hackathons">
 <meta property="og:type" content="website">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://maki0924.github.io/assets/hero.jpg">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="alternate" hreflang="ja" href="../index.html">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
   if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-<div class="page">
 
-<p class="lang"><button class="theme" type="button">Dark</button><a href="../index.html">日本語</a></p>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="#top">KOMEI MAKI</a>
+    <nav class="gnav">
+      <a href="#about">ABOUT</a>
+      <a href="#history">HISTORY</a>
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#research">RESEARCH</a>
+      <a href="#activities">ACTIVITIES</a>
+      <a href="#works">WORKS</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button">Dark</button>
+      <a href="../index.html">日本語</a>
+    </div>
+  </div>
+</header>
 
-<img class="photo" src="../assets/photo.jpg" alt="Photo of Komei Maki" width="120" height="169">
-<h1>Komei Maki</h1>
-<p class="sub">M.S. student, Graduate School of Science and Engineering Research (Informatics), Kindai University</p>
-
-<p class="intro">
-I research network clustering using graph machine learning.
-I also work as an AI engineer at Baseconnect Inc., improving the accuracy of a company-data production system and developing APIs, and I am developing the AI back-office service "Banto" at AIDEN.
-</p>
-
-<nav>
-  <a href="#history">History</a>
-  <a href="#work">Work</a>
-  <a href="#research">Research</a>
-  <a href="#activities">Activities</a>
-  <a href="https://github.com/Maki0924">GitHub</a>
-  <a href="https://x.com/omaeha_maki">X</a>
-</nav>
-
-<h2 id="history">History</h2>
-<table>
-  <tr><td>Nov 2026</td><td>Presented at <a href="https://scisisis.github.io/scis-isis-2026/index.html">SCIS&amp;ISIS 2026</a> (Hachioji, Tokyo)</td></tr>
-  <tr><td>Sep 2026</td><td>Received the Excellent Presentation Award at <a href="https://www.mathsoc.jp/publicity/newsfss2026.html">the 42nd Fuzzy System Symposium (FSS2026)</a></td></tr>
-  <tr><td>Sep 2026</td><td>Joined <a href="https://aiden-ai.jp/about">AIDEN</a> to develop "<a href="https://aiden-ai.jp/banto/">Banto</a>"</td></tr>
-  <tr><td>Apr 2026</td><td>Entered the master’s program, Kindai University (expected completion: 2028)</td></tr>
-  <tr><td>Feb 2026</td><td>Started internship at <a href="https://company.baseconnect.in/">Baseconnect Inc.</a></td></tr>
-  <tr><td>Aug 2025</td><td>Short-term study abroad in Canada (about one month)</td></tr>
-  <tr><td>Apr 2025</td><td>Selected as a merit scholarship student at Kindai University</td></tr>
-  <tr><td>Jul 2024</td><td>Scored 715 on the TOEIC</td></tr>
-  <tr><td>Feb 2024</td><td>Two-week internship at <a href="https://www.jtp.co.jp/">JTP Co., Ltd.</a></td></tr>
-</table>
-
-<h2 id="work">Work Experience</h2>
-<p>
-<b class="item"><a href="https://company.baseconnect.in/">Baseconnect Inc.</a></b> — AI Engineer Intern<br>
-<span class="note">Feb 2026 – present</span>
-</p>
-<p>
-I work on <a href="https://musubu.in/">Musubu</a>, a company database for B2B sales, and <a href="https://risk.dog/">Riskdog</a>, an AI-assisted business screening service, using Python, Ruby on Rails, and SQL.
-</p>
-<details class="more">
-<summary><span class="open">Read more</span><span class="close">Close</span></summary>
-<p>
-For Musubu, I worked on improving the accuracy of LLM-based information extraction in the system that produces company data.
-I revised the prompts, the rules for judging extraction results, and the regular expressions to improve extraction accuracy.
-</p>
-<p>
-For Riskdog, I modified and implemented APIs behind the data shown in the app.
-</p>
-</details>
-
-<p>
-<b class="item"><a href="https://aiden-ai.jp/about">AIDEN</a></b><br>
-<span class="note">Sep 2026 – present</span><br>
-I am developing <a href="https://aiden-ai.jp/banto/">Banto</a>, an AI service that runs the back office of small and medium-sized businesses through conversation — issuing invoices, tracking payment deadlines, and more, just by talking to it.
-</p>
-<details class="more">
-<summary><span class="open">Read more</span><span class="close">Close</span></summary>
-<p>
-I handle a wide range of work, from planning, implementing, and testing new features to running email delivery with Amazon SES.
-My main areas have been fixing issues around recurring billing, invoice and consumption-tax calculations, database performance, speeding up CI, and improving the mobile UI.
-</p>
-</details>
-
-<h2 id="research">Research</h2>
-<p><b class="item">DeepWalk with Network-Feature-Based Weighting</b></p>
-<details class="more">
-<summary><span class="open">Read more</span><span class="close">Close</span></summary>
-<p>
-To improve clustering performance on networks, I proposed a method that adjusts the transition probabilities of DeepWalk's random walks according to structural similarity and betweenness centrality.
-</p>
-<p>
-I ran 30 trials per condition on five datasets and evaluated clustering with the Adjusted Rand Index (ARI).
-On Karate and Polbooks, some of the proposed variants significantly outperformed DeepWalk.
-On Football the performance was comparable, and on Cora and CiteSeer no significant difference was found.
-For statistical evaluation I used the Mann–Whitney U test with Holm correction and Cliff’s δ as the effect size.
-</p>
-<table>
-  <tr><td>Nov 2026</td><td>2026 Joint 14th International Conference on Soft Computing and Intelligent Systems and 27th International Symposium on Advanced Intelligent Systems (SCIS&amp;ISIS 2026), Hachioji, Tokyo — full paper accepted and presented</td></tr>
-  <tr><td>Sep 2026</td><td>The 42nd Fuzzy System Symposium (FSS2026) — Excellent Presentation Award</td></tr>
-</table>
-</details>
-
-<h2 id="activities">Personal Activities</h2>
-<p>
-<b class="item"><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></b>
-</p>
-<table>
-  <tr><td>Nov 2026</td><td>Santa 2026 — in progress</td></tr>
-  <tr><td>Nov 2026</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026 <span class="nw">(ARC-AGI-2)</span></a> — participated</td></tr>
-  <tr><td>Oct 2026</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026 <span class="nw">(ARC-AGI-3)</span></a> — participated</td></tr>
-  <tr><td>Sep 2026</td><td><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a> — <span class="nw">30th / 3,575 teams</span> (top 1%)</td></tr>
-</table>
-
-<p>
-<b class="item">Hackathons &amp; Contests</b>
-</p>
-<table>
-  <tr><td>Nov 2026</td><td><a href="https://58hackathon.connpass.com/event/405339/">58 Hackathon</a> — upcoming</td></tr>
-  <tr><td>Aug 2026</td><td><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a> — participated</td></tr>
-  <tr><td>Jun 2026</td><td><a href="https://58hackathon.connpass.com/event/388565/">58 Hackathon</a> — GDGoC Award<br>Project: ShareKeep, a matching app where neighbors receive redelivery parcels on your behalf (team of 5) <a href="works/sharekeep.html">→ Project details</a></td></tr>
-  <tr><td>Feb 2026</td><td><a href="https://58hackathon.connpass.com/event/375494/">58 Hackathon</a> — Studist Award<br>Project: MGDA, a tool that automatically charts and analyzes tabular data (solo) <a href="works/mgda.html">→ Project details</a></td></tr>
-</table>
-
-<p>
-<b class="item">Articles</b>
-</p>
-<table>
-  <tr><td>Jul 2026</td><td><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">What I learned from a long-term internship at an AI startup</a> (Qiita, in Japanese)</td></tr>
-</table>
-
-<h2>Skills</h2>
-<p>
-Python / SQL / OpenAI API / NetworkX
-</p>
-
-<hr>
-<p class="note">Last updated: Nov 23, 2026</p>
-
+<div class="hero" id="top">
+  <div class="hero-text">
+    <h1 class="hero-name">Komei Maki</h1>
+    <p class="hero-sub">牧 幸芽</p>
+  </div>
 </div>
+
+<main class="page">
+
+<section class="section" id="about">
+  <div class="inner">
+    <div class="heading"><h2>ABOUT</h2><p>About me</p></div>
+    <div class="about">
+      <img class="about-icon" src="../assets/icon.jpg" alt="Lake Biwa seen from a snowy mountain" width="180" height="180">
+      <div class="about-text">
+        <p class="about-name">Komei Maki</p>
+        <p class="about-aff">M.S. student, Graduate School of Science and Engineering Research (Informatics), Kindai University</p>
+        <p>
+          I research network clustering using graph machine learning.
+          I also work as an AI engineer at Baseconnect Inc., improving the accuracy of a company-data production system and developing APIs, and I am developing the AI back-office service "Banto" at AIDEN.
+        </p>
+        <ul class="links">
+          <li><a href="https://github.com/Maki0924">GitHub</a></li>
+          <li><a href="https://x.com/omaeha_maki">X</a></li>
+          <li><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></li>
+          <li><a href="https://qiita.com/Maki0924">Qiita</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="history">
+  <div class="inner">
+    <div class="heading"><h2>HISTORY</h2><p>History</p></div>
+    <ul class="timeline">
+      <li><span class="date">Nov 2026</span><p>Presented at <a href="https://scisisis.github.io/scis-isis-2026/index.html">SCIS&amp;ISIS 2026</a> (Hachioji, Tokyo)</p></li>
+      <li><span class="date">Sep 2026</span><p>Received the Excellent Presentation Award at <a href="https://www.mathsoc.jp/publicity/newsfss2026.html">the 42nd Fuzzy System Symposium (FSS2026)</a></p></li>
+      <li><span class="date">Sep 2026</span><p>Joined <a href="https://aiden-ai.jp/about">AIDEN</a> to develop "<a href="https://aiden-ai.jp/banto/">Banto</a>"</p></li>
+      <li><span class="date">Apr 2026</span><p>Entered the master’s program, Kindai University (expected completion: 2028)</p></li>
+      <li><span class="date">Feb 2026</span><p>Started internship at <a href="https://company.baseconnect.in/">Baseconnect Inc.</a></p></li>
+      <li><span class="date">Aug 2025</span><p>Short-term study abroad in Canada (about one month)</p></li>
+      <li><span class="date">Apr 2025</span><p>Selected as a merit scholarship student at Kindai University</p></li>
+      <li><span class="date">Jul 2024</span><p>Scored 715 on the TOEIC</p></li>
+      <li><span class="date">Feb 2024</span><p>Two-week internship at <a href="https://www.jtp.co.jp/">JTP Co., Ltd.</a></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="inner">
+    <div class="heading"><h2>EXPERIENCE</h2><p>Work experience</p></div>
+
+    <div class="card">
+      <div class="card-head"><h3><a href="https://company.baseconnect.in/">Baseconnect Inc.</a></h3><span class="muted">AI Engineer Intern　Feb 2026 – present</span></div>
+      <p>I work on <a href="https://musubu.in/">Musubu</a>, a company database for B2B sales, and <a href="https://risk.dog/">Riskdog</a>, an AI-assisted business screening service, using Python, Ruby on Rails, and SQL.</p>
+      <details class="more">
+        <summary><span class="open">Read more</span><span class="close">Close</span></summary>
+        <p>For Musubu, I worked on improving the accuracy of LLM-based information extraction in the system that produces company data. I revised the prompts, the rules for judging extraction results, and the regular expressions to improve extraction accuracy.</p>
+        <p>For Riskdog, I modified and implemented APIs behind the data shown in the app.</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3><a href="https://aiden-ai.jp/about">AIDEN</a></h3><span class="muted">Sep 2026 – present</span></div>
+      <p>I am developing <a href="https://aiden-ai.jp/banto/">Banto</a>, an AI service that runs the back office of small and medium-sized businesses through conversation — issuing invoices, tracking payment deadlines, and more, just by talking to it.</p>
+      <details class="more">
+        <summary><span class="open">Read more</span><span class="close">Close</span></summary>
+        <p>I handle a wide range of work, from planning, implementing, and testing new features to running email delivery with Amazon SES. My main areas have been fixing issues around recurring billing, invoice and consumption-tax calculations, database performance, speeding up CI, and improving the mobile UI.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="inner">
+    <div class="heading"><h2>RESEARCH</h2><p>Research</p></div>
+    <div class="card">
+      <h3>Improving Node Embeddings for Better Network Clustering Performance</h3>
+      <p class="muted">(DeepWalk with Network-Feature-Based Weighting)</p>
+      <details class="more">
+        <summary><span class="open">Read more</span><span class="close">Close</span></summary>
+        <p>To improve clustering performance on networks, I proposed a method that adjusts the transition probabilities of DeepWalk's random walks according to structural similarity and betweenness centrality.</p>
+        <p>I ran 30 trials per condition on five datasets and evaluated clustering with the Adjusted Rand Index (ARI). On Karate and Polbooks, some of the proposed variants significantly outperformed DeepWalk. On Football the performance was comparable, and on Cora and CiteSeer no significant difference was found. For statistical evaluation I used the Mann–Whitney U test with Holm correction and Cliff’s δ as the effect size.</p>
+      </details>
+      <ul class="list" style="margin-top:1em">
+        <li><span class="date">Nov 2026</span><p>2026 Joint 14th International Conference on Soft Computing and Intelligent Systems and 27th International Symposium on Advanced Intelligent Systems (SCIS&amp;ISIS 2026), Hachioji, Tokyo — full paper accepted and presented</p></li>
+        <li><span class="date">Sep 2026</span><p>The 42nd Fuzzy System Symposium (FSS2026) — Excellent Presentation Award</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="activities">
+  <div class="inner">
+    <div class="heading"><h2>ACTIVITIES</h2><p>Activities</p></div>
+
+    <h3 class="sub-h"><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></h3>
+    <ul class="list">
+      <li><span class="date">Nov 2026</span><p>Santa 2026 — in progress</p></li>
+      <li><span class="date">Nov 2026</span><p><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026 <span class="nw">(ARC-AGI-2)</span></a> — participated</p></li>
+      <li><span class="date">Oct 2026</span><p><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026 <span class="nw">(ARC-AGI-3)</span></a> — participated</p></li>
+      <li><span class="date">Sep 2026</span><p><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a> — <span class="nw">30th / 3,575 teams</span> (top 1%)</p></li>
+    </ul>
+
+    <h3 class="sub-h">Hackathons &amp; Contests</h3>
+    <ul class="list">
+      <li><span class="date">Nov 2026</span><p><a href="https://58hackathon.connpass.com/event/405339/">58 Hackathon</a> — upcoming</p></li>
+      <li><span class="date">Aug 2026</span><p><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a> — participated</p></li>
+      <li><span class="date">Jun 2026</span><p><a href="https://58hackathon.connpass.com/event/388565/">58 Hackathon</a> — GDGoC Award (ShareKeep)</p></li>
+      <li><span class="date">Feb 2026</span><p><a href="https://58hackathon.connpass.com/event/375494/">58 Hackathon</a> — Studist Award (MGDA)</p></li>
+    </ul>
+
+    <h3 class="sub-h">Articles</h3>
+    <ul class="list">
+      <li><span class="date">Jul 2026</span><p><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">What I learned from a long-term internship at an AI startup</a> (Qiita, in Japanese)</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="works">
+  <div class="inner">
+    <div class="heading"><h2>WORKS</h2><p>Works</p></div>
+    <div class="works">
+      <a class="work" href="works/mgda.html">
+        <img src="../assets/works/mgda-graph.jpg" alt="MGDA graph view" loading="lazy">
+        <div class="body">
+          <h3>MGDA</h3>
+          <p class="muted">Feb 2026 · 58 Hackathon · Studist Award · Solo</p>
+          <p>A tool that automatically charts and analyzes tabular data</p>
+          <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>igraph</li><li>AWS</li></ul>
+        </div>
+      </a>
+      <a class="work" href="works/sharekeep.html">
+        <img src="../assets/works/sharekeep-logo.jpg" alt="ShareKeep logo" loading="lazy" style="object-fit:contain;background:#fff">
+        <div class="body">
+          <h3>ShareKeep</h3>
+          <p class="muted">Jun 2026 · 58 Hackathon · GDGoC Award · Team of 5</p>
+          <p>A matching app where neighbors receive redelivery parcels on your behalf</p>
+          <ul class="tags"><li>React Native</li><li>Supabase</li><li>GBM</li></ul>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="inner">
+    <div class="heading"><h2>SKILLS</h2><p>Skills</p></div>
+    <ul class="skills">
+      <li>Python</li><li>SQL</li><li>OpenAI API</li><li>NetworkX</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p><a href="https://github.com/Maki0924">GitHub</a>　<a href="https://x.com/omaeha_maki">X</a></p>
+  <p>Last updated: Nov 23, 2026　© 2026 Komei Maki</p>
+</footer>
+
 <script src="../assets/site.js"></script>
 </body>
 </html>

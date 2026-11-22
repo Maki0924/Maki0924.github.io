@@ -3,26 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MGDA — 牧 幸芽 のページ</title>
+<title>MGDA | Komei Maki</title>
 <meta name="description" content="CSVのテーブルデータからグラフを作って、クラスタリングや中心性分析までを自動で行うツール。58ハッカソンで作りました。">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="alternate" hreflang="en" href="../en/works/mgda.html">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
   if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-<div class="page">
 
-<p class="lang"><button class="theme" type="button">Dark</button><a href="../en/works/mgda.html">English</a></p>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="../index.html">KOMEI MAKI</a>
+    <nav class="gnav">
+      <a href="../index.html#about">ABOUT</a>
+      <a href="../index.html#history">HISTORY</a>
+      <a href="../index.html#experience">EXPERIENCE</a>
+      <a href="../index.html#research">RESEARCH</a>
+      <a href="../index.html#activities">ACTIVITIES</a>
+      <a href="../index.html#works">WORKS</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button">Dark</button>
+      <a href="../en/works/mgda.html">English</a>
+    </div>
+  </div>
+</header>
 
-<p class="back"><a href="../index.html#activities">← トップに戻る</a></p>
+<div class="page-head">
+  <p class="label">WORKS</p>
+  <h1>MGDA（Market Graph Diagnosis AI）</h1>
+  <p class="meta"><span class="nw">2026年2月</span>　<span class="nw">58ハッカソン</span>　<span class="nw">スタディスト賞</span>　<span class="nw">個人参加</span></p>
+</div>
 
-<h1>MGDA（Market Graph Diagnosis AI）</h1>
-<p class="meta">2026年2月　58ハッカソン　スタディスト賞　個人参加</p>
+<main class="page">
+<div class="doc">
+
+<p class="back"><a href="../index.html#works">← WORKSに戻る</a></p>
 
 <figure>
 <img src="../assets/works/mgda-graph.jpg" alt="MGDAのグラフ表示画面" loading="lazy">
@@ -64,12 +86,12 @@
 </figure>
 
 <h2>使用技術</h2>
-<p>
-Next.js / React / TypeScript / Zustand / Sigma.js / Graphology<br>
-FastAPI / Polars / python-igraph / leidenalg / scikit-learn / SciPy<br>
-OpenAI API（GPT-5-nano）<br>
-Docker / GitHub Actions / AWS（ECR, EC2, DynamoDB, S3）
-</p>
+<ul class="stack">
+  <li>Next.js</li><li>React</li><li>TypeScript</li><li>Zustand</li><li>Sigma.js</li><li>Graphology</li>
+  <li>FastAPI</li><li>Polars</li><li>python-igraph</li><li>leidenalg</li><li>scikit-learn</li><li>SciPy</li>
+  <li>OpenAI API（GPT-5-nano）</li>
+  <li>Docker</li><li>GitHub Actions</li><li>AWS（ECR, EC2, DynamoDB, S3）</li>
+</ul>
 
 <h2>振り返り</h2>
 <p>
@@ -84,10 +106,16 @@ GPT-5-nanoにどうデータを渡すかが面倒でした。速度を優先し�
   <li><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン（connpass）</a></li>
 </ul>
 
-<hr>
-<p class="note"><a href="../index.html#activities">← トップに戻る</a></p>
+<p class="back" style="margin-top:3em"><a href="../index.html#works">← WORKSに戻る</a></p>
 
 </div>
+</main>
+
+<footer class="footer">
+  <p><a href="https://github.com/Maki0924">GitHub</a>　<a href="https://x.com/omaeha_maki">X</a></p>
+  <p>© 2026 Komei Maki</p>
+</footer>
+
 <script src="../assets/site.js"></script>
 <script type="module" src="../assets/budoux.js"></script>
 </body>

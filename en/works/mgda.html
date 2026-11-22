@@ -3,26 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MGDA — Komei Maki</title>
+<title>MGDA | Komei Maki</title>
 <meta name="description" content="A tool that builds graphs from CSV table data and runs clustering and centrality analysis automatically. Made at 58 Hackathon.">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="alternate" hreflang="ja" href="../../works/mgda.html">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
   if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
-<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
-<div class="page">
 
-<p class="lang"><button class="theme" type="button">Dark</button><a href="../../works/mgda.html">日本語</a></p>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="../index.html">KOMEI MAKI</a>
+    <nav class="gnav">
+      <a href="../index.html#about">ABOUT</a>
+      <a href="../index.html#history">HISTORY</a>
+      <a href="../index.html#experience">EXPERIENCE</a>
+      <a href="../index.html#research">RESEARCH</a>
+      <a href="../index.html#activities">ACTIVITIES</a>
+      <a href="../index.html#works">WORKS</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button">Dark</button>
+      <a href="../../works/mgda.html">日本語</a>
+    </div>
+  </div>
+</header>
 
-<p class="back"><a href="../index.html#activities">← Back to top</a></p>
+<div class="page-head">
+  <p class="label">WORKS</p>
+  <h1>MGDA (Market Graph Diagnosis AI)</h1>
+  <p class="meta"><span class="nw">Feb 2026</span>　<span class="nw">58 Hackathon</span>　<span class="nw">Studist Award</span>　<span class="nw">Solo entry</span></p>
+</div>
 
-<h1>MGDA (Market Graph Diagnosis AI)</h1>
-<p class="meta">Feb 2026　58 Hackathon　Studist Award　Solo entry</p>
+<main class="page">
+<div class="doc">
+
+<p class="back"><a href="../index.html#works">← Back to Works</a></p>
 
 <figure>
 <img src="../../assets/works/mgda-graph.jpg" alt="MGDA graph view" loading="lazy">
@@ -64,12 +86,12 @@ The goal was to make generating and analyzing graph data easy.
 </figure>
 
 <h2>Tech stack</h2>
-<p>
-Next.js / React / TypeScript / Zustand / Sigma.js / Graphology<br>
-FastAPI / Polars / python-igraph / leidenalg / scikit-learn / SciPy<br>
-OpenAI API (GPT-5-nano)<br>
-Docker / GitHub Actions / AWS (ECR, EC2, DynamoDB, S3)
-</p>
+<ul class="stack">
+  <li>Next.js</li><li>React</li><li>TypeScript</li><li>Zustand</li><li>Sigma.js</li><li>Graphology</li>
+  <li>FastAPI</li><li>Polars</li><li>python-igraph</li><li>leidenalg</li><li>scikit-learn</li><li>SciPy</li>
+  <li>OpenAI API (GPT-5-nano)</li>
+  <li>Docker</li><li>GitHub Actions</li><li>AWS (ECR, EC2, DynamoDB, S3)</li>
+</ul>
 
 <h2>Looking back</h2>
 <p>
@@ -84,10 +106,16 @@ Working alone felt a bit lonely, but it was a good first hackathon.
   <li><a href="https://58hackathon.connpass.com/event/375494/">58 Hackathon (connpass)</a></li>
 </ul>
 
-<hr>
-<p class="note"><a href="../index.html#activities">← Back to top</a></p>
+<p class="back" style="margin-top:3em"><a href="../index.html#works">← Back to Works</a></p>
 
 </div>
+</main>
+
+<footer class="footer">
+  <p><a href="https://github.com/Maki0924">GitHub</a>　<a href="https://x.com/omaeha_maki">X</a></p>
+  <p>© 2026 Komei Maki</p>
+</footer>
+
 <script src="../../assets/site.js"></script>
 </body>
 </html>

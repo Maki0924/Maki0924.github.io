@@ -3,144 +3,203 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>牧 幸芽 のページ</title>
+<title>牧 幸芽 | Komei Maki</title>
 <meta name="description" content="牧 幸芽（近畿大学大学院 情報学研究科）のポートフォリオ。グラフ機械学習の研究、実務経験、Kaggle・ハッカソンの記録。">
-<meta property="og:title" content="牧 幸芽 のページ">
-<meta property="og:description" content="グラフ機械学習の研究、実務経験、Kaggle・ハッカソンの記録">
+<meta property="og:title" content="牧 幸芽 | Komei Maki">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://maki0924.github.io/assets/hero.jpg">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
   if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="page">
 
-<p class="lang"><button class="theme" type="button">Dark</button><a href="en/index.html">English</a></p>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="#top">KOMEI MAKI</a>
+    <nav class="gnav">
+      <a href="#about">ABOUT</a>
+      <a href="#history">HISTORY</a>
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#research">RESEARCH</a>
+      <a href="#activities">ACTIVITIES</a>
+      <a href="#works">WORKS</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button">Dark</button>
+      <a href="en/index.html">English</a>
+    </div>
+  </div>
+</header>
 
-<img class="photo" src="assets/photo.jpg" alt="牧 幸芽 の写真" width="120" height="169">
-<h1>牧 幸芽<span class="yomi">（まき こうめい）</span></h1>
-<p class="sub">近畿大学大学院 情報学研究科 修士1年</p>
-
-<p class="intro">
-グラフ機械学習を用いたネットワーククラスタリングを研究しています。
-Baseconnect株式会社ではAIエンジニアとして、企業データの製造システムの精度改善やAPI開発を、株式会社AIDENではAIバックオフィスサービス「番頭」の開発をしています。
-</p>
-
-<nav>
-  <a href="#history">経歴</a>
-  <a href="#work">実務</a>
-  <a href="#research">研究</a>
-  <a href="#activities">活動</a>
-  <a href="https://github.com/Maki0924">GitHub</a>
-  <a href="https://x.com/omaeha_maki">X</a>
-</nav>
-
-<h2 id="history">経歴</h2>
-<table>
-  <tr><td>2026.11</td><td>国際会議 <a href="https://scisisis.github.io/scis-isis-2026/index.html">SCIS&amp;ISIS 2026</a>（東京・八王子）で発表</td></tr>
-  <tr><td>2026.09</td><td><a href="https://www.mathsoc.jp/publicity/newsfss2026.html">第42回ファジィシステムシンポジウム（FSS2026）</a>で優秀発表賞を受賞</td></tr>
-  <tr><td>2026.09</td><td><a href="https://aiden-ai.jp/about">株式会社AIDEN</a> で「<a href="https://aiden-ai.jp/banto/">番頭</a>」の開発に参加</td></tr>
-  <tr><td>2026.04</td><td>近畿大学大学院 情報学研究科 入学（2028年修了予定）</td></tr>
-  <tr><td>2026.02</td><td><a href="https://company.baseconnect.in/">Baseconnect株式会社</a> でインターン開始</td></tr>
-  <tr><td>2025.08</td><td>カナダへ短期留学（約1か月）</td></tr>
-  <tr><td>2025.04</td><td>近畿大学の特待生に選出</td></tr>
-  <tr><td>2024.07</td><td>TOEIC 715点取得</td></tr>
-  <tr><td>2024.02</td><td><a href="https://www.jtp.co.jp/">JTP株式会社</a> で2週間のインターンに参加</td></tr>
-</table>
-
-<h2 id="work">実務経験</h2>
-<p>
-<b class="item"><a href="https://company.baseconnect.in/">Baseconnect株式会社</a></b>　AIエンジニアインターン<br>
-<span class="note">2026年2月〜現在</span>
-</p>
-<p>
-Python、Ruby on Rails、SQLを使って、法人営業支援データベース「<a href="https://musubu.in/">Musubu</a>」とAI審査支援サービス「<a href="https://risk.dog/">Riskdog</a>」の開発に携わっています。
-</p>
-<details class="more">
-<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
-<p>
-Musubuでは、企業情報を製造するシステムで、LLMを使った情報抽出の精度改善を担当しました。
-プロンプト、抽出結果の判定ルール、正規表現を見直し、抽出精度を改善しました。
-</p>
-<p>
-Riskdogでは、画面に表示するデータに関わるAPIの改修や実装を担当しました。
-</p>
-</details>
-
-<p>
-<b class="item"><a href="https://aiden-ai.jp/about">株式会社AIDEN</a></b><br>
-<span class="note">2026年9月〜現在</span><br>
-中小企業のバックオフィスを会話だけで動かすAIサービス「<a href="https://aiden-ai.jp/banto/">番頭（Banto）</a>」の開発に取り組んでいます。請求書の発行や支払期限の管理などを、話しかけるだけで任せられるサービスです。
-</p>
-<details class="more">
-<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
-<p>
-新規機能の検討・実装・テストから、Amazon SESを使ったメール配信の運用まで、幅広く担当しています。
-主に、定期課金まわりの不具合対策、請求書や消費税の計算処理、データベースの性能改善、CIの高速化、スマホ表示の改善などに取り組みました。
-</p>
-</details>
-
-<h2 id="research">研究</h2>
-<p><b class="item">ネットワーククラスタリングの性能向上を目的としたノード埋め込みの改善</b><br>（DeepWalk with Network-Feature-Based Weighting）</p>
-<details class="more">
-<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
-<p>
-ネットワーク上のノードをグループ分けするクラスタリング性能を高めるため、DeepWalkのランダムウォークの遷移確率を、構造類似度や媒介中心性に応じて調整する手法を提案しました。
-</p>
-<p>
-5つのデータセットで各条件を30試行し、クラスタリング結果をAdjusted Rand Index（ARI）で評価しました。
-KarateとPolbooksでは一部の提案手法がDeepWalkを有意に上回りました。
-Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認されませんでした。
-統計評価にはMann–Whitney U検定、Holm補正、Cliff’s δを用いました。
-</p>
-<table>
-  <tr><td>2026.11</td><td>SCIS&amp;ISIS 2026（東京・八王子）フルペーパー採択・発表<br><span class="note">2026 Joint 14th International Conference on Soft Computing and Intelligent Systems and 27th International Symposium on Advanced Intelligent Systems</span></td></tr>
-  <tr><td>2026.09</td><td>第42回ファジィシステムシンポジウム（FSS2026）優秀発表賞</td></tr>
-</table>
-</details>
-
-<h2 id="activities">個人活動</h2>
-<p>
-<b class="item"><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></b>
-</p>
-<table>
-  <tr><td>2026.11</td><td>Santa 2026　参加中</td></tr>
-  <tr><td>2026.11</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026<span class="nw">（ARC-AGI-2）</span></a>　参加</td></tr>
-  <tr><td>2026.10</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026<span class="nw">（ARC-AGI-3）</span></a>　参加</td></tr>
-  <tr><td>2026.09</td><td><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a>　<span class="nw">30位 / 3,575チーム</span>（上位1%）</td></tr>
-</table>
-
-<p>
-<b class="item">ハッカソン・大会など</b>
-</p>
-<table>
-  <tr><td>2026.11</td><td><a href="https://58hackathon.connpass.com/event/405339/">58ハッカソン</a>　出場予定</td></tr>
-  <tr><td>2026.08</td><td><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a>　出場</td></tr>
-  <tr><td>2026.06</td><td><a href="https://58hackathon.connpass.com/event/388565/">58ハッカソン</a>　GDGoC賞<br>作品：ShareKeep — 再配達になる荷物を、近所の人が代わりに受け取るマッチングアプリ（5人チーム）　<a href="works/sharekeep.html">→ 作品詳細はこちら</a></td></tr>
-  <tr><td>2026.02</td><td><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン</a>　スタディスト賞<br>作品：MGDA — テーブルデータからグラフ化・分析までを自動で行うツール（個人参加）　<a href="works/mgda.html">→ 作品詳細はこちら</a></td></tr>
-</table>
-
-<p>
-<b class="item">記事</b>
-</p>
-<table>
-  <tr><td>2026.07</td><td><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">AIスタートアップでの長期インターンで学んだこと</a>（Qiita）</td></tr>
-</table>
-
-<h2>主な使用技術</h2>
-<p>
-Python / SQL / OpenAI API / NetworkX
-</p>
-
-<hr>
-<p class="note">最終更新 2026.11.23</p>
-
+<div class="hero" id="top">
+  <div class="hero-text">
+    <h1 class="hero-name">Komei Maki</h1>
+    <p class="hero-sub">牧 幸芽</p>
+  </div>
 </div>
+
+<main class="page">
+
+<section class="section" id="about">
+  <div class="inner">
+    <div class="heading"><h2>ABOUT</h2><p>自己紹介</p></div>
+    <div class="about">
+      <img class="about-icon" src="assets/icon.jpg" alt="雪山から見た琵琶湖" width="180" height="180">
+      <div class="about-text">
+        <p class="about-name">牧 幸芽<span class="yomi">（まき こうめい）</span></p>
+        <p class="about-aff">近畿大学大学院 情報学研究科 修士1年</p>
+        <p>
+          グラフ機械学習を用いたネットワーククラスタリングを研究しています。
+          Baseconnect株式会社ではAIエンジニアとして、企業データの製造システムの精度改善やAPI開発を、株式会社AIDENではAIバックオフィスサービス「番頭」の開発をしています。
+        </p>
+        <ul class="links">
+          <li><a href="https://github.com/Maki0924">GitHub</a></li>
+          <li><a href="https://x.com/omaeha_maki">X</a></li>
+          <li><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></li>
+          <li><a href="https://qiita.com/Maki0924">Qiita</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="history">
+  <div class="inner">
+    <div class="heading"><h2>HISTORY</h2><p>経歴</p></div>
+    <ul class="timeline">
+      <li><span class="date">2026.11</span><p>国際会議 <a href="https://scisisis.github.io/scis-isis-2026/index.html">SCIS&amp;ISIS 2026</a>（東京・八王子）で発表</p></li>
+      <li><span class="date">2026.09</span><p><a href="https://www.mathsoc.jp/publicity/newsfss2026.html">第42回ファジィシステムシンポジウム（FSS2026）</a>で優秀発表賞を受賞</p></li>
+      <li><span class="date">2026.09</span><p><a href="https://aiden-ai.jp/about">株式会社AIDEN</a> で「<a href="https://aiden-ai.jp/banto/">番頭</a>」の開発に参加</p></li>
+      <li><span class="date">2026.04</span><p>近畿大学大学院 情報学研究科 入学（2028年修了予定）</p></li>
+      <li><span class="date">2026.02</span><p><a href="https://company.baseconnect.in/">Baseconnect株式会社</a> でインターン開始</p></li>
+      <li><span class="date">2025.08</span><p>カナダへ短期留学（約1か月）</p></li>
+      <li><span class="date">2025.04</span><p>近畿大学の特待生に選出</p></li>
+      <li><span class="date">2024.07</span><p>TOEIC 715点取得</p></li>
+      <li><span class="date">2024.02</span><p><a href="https://www.jtp.co.jp/">JTP株式会社</a> で2週間のインターンに参加</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="inner">
+    <div class="heading"><h2>EXPERIENCE</h2><p>実務経験</p></div>
+
+    <div class="card">
+      <div class="card-head"><h3><a href="https://company.baseconnect.in/">Baseconnect株式会社</a></h3><span class="muted">AIエンジニアインターン　2026年2月〜現在</span></div>
+      <p>Python、Ruby on Rails、SQLを使って、法人営業支援データベース「<a href="https://musubu.in/">Musubu</a>」とAI審査支援サービス「<a href="https://risk.dog/">Riskdog</a>」の開発に携わっています。</p>
+      <details class="more">
+        <summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+        <p>Musubuでは、企業情報を製造するシステムで、LLMを使った情報抽出の精度改善を担当しました。プロンプト、抽出結果の判定ルール、正規表現を見直し、抽出精度を改善しました。</p>
+        <p>Riskdogでは、画面に表示するデータに関わるAPIの改修や実装を担当しました。</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3><a href="https://aiden-ai.jp/about">株式会社AIDEN</a></h3><span class="muted">2026年9月〜現在</span></div>
+      <p>中小企業のバックオフィスを会話だけで動かすAIサービス「<a href="https://aiden-ai.jp/banto/">番頭（Banto）</a>」の開発に取り組んでいます。請求書の発行や支払期限の管理などを、話しかけるだけで任せられるサービスです。</p>
+      <details class="more">
+        <summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+        <p>新規機能の検討・実装・テストから、Amazon SESを使ったメール配信の運用まで、幅広く担当しています。主に、定期課金まわりの不具合対策、請求書や消費税の計算処理、データベースの性能改善、CIの高速化、スマホ表示の改善などに取り組みました。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="inner">
+    <div class="heading"><h2>RESEARCH</h2><p>研究</p></div>
+    <div class="card">
+      <h3>ネットワーククラスタリングの性能向上を目的としたノード埋め込みの改善</h3>
+      <p class="muted">（DeepWalk with Network-Feature-Based Weighting）</p>
+      <details class="more">
+        <summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+        <p>ネットワーク上のノードをグループ分けするクラスタリング性能を高めるため、DeepWalkのランダムウォークの遷移確率を、構造類似度や媒介中心性に応じて調整する手法を提案しました。</p>
+        <p>5つのデータセットで各条件を30試行し、クラスタリング結果をAdjusted Rand Index（ARI）で評価しました。KarateとPolbooksでは一部の提案手法がDeepWalkを有意に上回りました。Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認されませんでした。統計評価にはMann–Whitney U検定、Holm補正、Cliff’s δを用いました。</p>
+      </details>
+      <ul class="list" style="margin-top:1em">
+        <li><span class="date">2026.11</span><p>SCIS&amp;ISIS 2026（東京・八王子）フルペーパー採択・発表</p></li>
+        <li><span class="date">2026.09</span><p>第42回ファジィシステムシンポジウム（FSS2026）優秀発表賞</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="activities">
+  <div class="inner">
+    <div class="heading"><h2>ACTIVITIES</h2><p>個人活動</p></div>
+
+    <h3 class="sub-h"><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></h3>
+    <ul class="list">
+      <li><span class="date">2026.11</span><p>Santa 2026　参加中</p></li>
+      <li><span class="date">2026.11</span><p><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026<span class="nw">（ARC-AGI-2）</span></a>　参加</p></li>
+      <li><span class="date">2026.10</span><p><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026<span class="nw">（ARC-AGI-3）</span></a>　参加</p></li>
+      <li><span class="date">2026.09</span><p><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a>　<span class="nw">30位 / 3,575チーム</span>（上位1%）</p></li>
+    </ul>
+
+    <h3 class="sub-h">ハッカソン・大会など</h3>
+    <ul class="list">
+      <li><span class="date">2026.11</span><p><a href="https://58hackathon.connpass.com/event/405339/">58ハッカソン</a>　出場予定</p></li>
+      <li><span class="date">2026.08</span><p><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a>　出場</p></li>
+      <li><span class="date">2026.06</span><p><a href="https://58hackathon.connpass.com/event/388565/">58ハッカソン</a>　GDGoC賞（ShareKeep）</p></li>
+      <li><span class="date">2026.02</span><p><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン</a>　スタディスト賞（MGDA）</p></li>
+    </ul>
+
+    <h3 class="sub-h">記事</h3>
+    <ul class="list">
+      <li><span class="date">2026.07</span><p><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">AIスタートアップでの長期インターンで学んだこと</a>（Qiita）</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="works">
+  <div class="inner">
+    <div class="heading"><h2>WORKS</h2><p>作品</p></div>
+    <div class="works">
+      <a class="work" href="works/mgda.html">
+        <img src="assets/works/mgda-graph.jpg" alt="MGDAのグラフ画面" loading="lazy">
+        <div class="body">
+          <h3>MGDA</h3>
+          <p class="muted">2026.02　58ハッカソン　スタディスト賞　個人参加</p>
+          <p>テーブルデータからグラフ化・分析までを自動で行うツール</p>
+          <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>igraph</li><li>AWS</li></ul>
+        </div>
+      </a>
+      <a class="work" href="works/sharekeep.html">
+        <img src="assets/works/sharekeep-logo.jpg" alt="ShareKeepのロゴ" loading="lazy" style="object-fit:contain;background:#fff">
+        <div class="body">
+          <h3>ShareKeep</h3>
+          <p class="muted">2026.06　58ハッカソン　GDGoC賞　5人チーム</p>
+          <p>再配達になる荷物を、近所の人が代わりに受け取るマッチングアプリ</p>
+          <ul class="tags"><li>React Native</li><li>Supabase</li><li>GBM</li></ul>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="inner">
+    <div class="heading"><h2>SKILLS</h2><p>主な使用技術</p></div>
+    <ul class="skills">
+      <li>Python</li><li>SQL</li><li>OpenAI API</li><li>NetworkX</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p><a href="https://github.com/Maki0924">GitHub</a>　<a href="https://x.com/omaeha_maki">X</a></p>
+  <p>最終更新 2026.11.23　© 2026 Komei Maki</p>
+</footer>
+
 <script src="assets/site.js"></script>
 <script type="module" src="assets/budoux.js"></script>
 </body>
