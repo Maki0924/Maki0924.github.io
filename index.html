@@ -187,7 +187,7 @@ Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認さ
 <b class="item">記事</b>
 </p>
 <table>
-  <tr><td>2026.07</td><td><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">初PRが1000行を超えてしまった大学院生が、長期インターンで学んだこと</a>（Qiita）</td></tr>
+  <tr><td>2026.07</td><td><a href="https://qiita.com/Maki0924/items/d26279f28bdd7b6dce75">AIスタートアップでの長期インターンで学んだこと</a>（Qiita）</td></tr>
 </table>
 
 <h2>主な使用技術</h2>
@@ -211,9 +211,17 @@ Python / SQL / OpenAI API / NetworkX
   };
 </script>
 <script type="module">
-  import { loadDefaultJapaneseParser } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/index.js';
-  var parser = loadDefaultJapaneseParser();
-  document.querySelectorAll('.page p, .page td, .page h1, .page h2, .page summary').forEach(function (el) { parser.applyToElement(el); });
+  import { Parser } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/parser.js';
+  import { model } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/data/models/ja.js';
+  var parser = new Parser(model);
+  document.querySelectorAll('.page p, .page td, .page h1, .page h2, .page summary').forEach(function (el) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (n) {
+      if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.nodeValue)) n.nodeValue = parser.parse(n.nodeValue).join('\u200b');
+    });
+    el.style.wordBreak = 'keep-all';
+  });
 </script>
 </body>
 </html>
