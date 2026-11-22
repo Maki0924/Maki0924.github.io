@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
-  if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  if (!t) t = 'light';
   document.documentElement.dataset.theme = t;
 </script>
 <style>
@@ -30,6 +30,8 @@
     color: var(--text);
     font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
     line-height: 1.9;
+    line-break: strict;
+    overflow-wrap: anywhere;
   }
   .page {
     max-width: 38em;
@@ -38,7 +40,11 @@
     background: var(--page);
     border: 1px solid var(--line);
   }
-  @media (max-width: 600px) { .page { margin: 0; border: none; } }
+  @media (max-width: 600px) {
+    .page { margin: 0; border: none; }
+    .page .photo { width: 84px; margin-left: 0.8em; }
+    .intro { clear: both; }
+  }
   .lang { text-align: right; font-size: 0.9em; margin: 0 0 1em; }
   .lang a, .lang button { display: inline-block; font: inherit; text-decoration: none; color: var(--accent); background: none;
     border: 1px solid var(--line); padding: 0.3em 1em; margin-left: 0.4em; cursor: pointer; }
@@ -78,7 +84,7 @@
 <h1>牧 幸芽<span class="yomi">（まき こうめい）</span></h1>
 <p class="sub">近畿大学大学院 情報学研究科 修士1年</p>
 
-<p>
+<p class="intro">
 グラフ機械学習を用いたネットワーククラスタリングを研究しています。
 Baseconnect株式会社ではAIエンジニアとして、企業データの製造システムの精度改善やAPI開発を、株式会社AIDENではAIバックオフィスサービス「番頭」の開発をしています。
 </p>
@@ -203,6 +209,11 @@ Python / SQL / OpenAI API / NetworkX
     try { localStorage.setItem('theme', t); } catch (e) {}
     label();
   };
+</script>
+<script type="module">
+  import { loadDefaultJapaneseParser } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/index.js';
+  var parser = loadDefaultJapaneseParser();
+  document.querySelectorAll('.page p, .page td, .page h1, .page h2, .page summary').forEach(function (el) { parser.applyToElement(el); });
 </script>
 </body>
 </html>
