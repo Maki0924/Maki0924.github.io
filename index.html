@@ -218,7 +218,14 @@ Python / SQL / OpenAI API / NetworkX
     var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(function (n) {
-      if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.nodeValue)) n.nodeValue = parser.parse(n.nodeValue).join('\u200b');
+      if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.nodeValue)) {
+        var out = [];
+        parser.parse(n.nodeValue).forEach(function (c) {
+          if (out.length && /[0-9０-９]$/.test(out[out.length - 1]) && /^[0-9０-９]/.test(c)) out[out.length - 1] += c;
+          else out.push(c);
+        });
+        n.nodeValue = out.join('\u200b');
+      }
     });
     el.style.wordBreak = 'keep-all';
   });
