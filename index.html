@@ -72,6 +72,7 @@
   p:has(> b.item) { margin-top: 2.6em; }
   h2 + p:has(> b.item) { margin-top: 0; }
   b.item::before { content: "●"; color: var(--accent); font-size: 0.7em; margin-right: 0.5em; vertical-align: 0.15em; }
+  .nw { white-space: nowrap; }
   hr { border: none; border-top: 1px dashed var(--line); margin: 2.5em 0 1em; }
 </style>
 </head>
@@ -168,9 +169,9 @@ Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認さ
 </p>
 <table>
   <tr><td>2026.11</td><td>Santa 2026　参加中</td></tr>
-  <tr><td>2026.11</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026（ARC-AGI-2）</a>　参加</td></tr>
-  <tr><td>2026.10</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026（ARC-AGI-3）</a>　参加</td></tr>
-  <tr><td>2026.09</td><td><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a>　30位 / 3,575チーム（上位1%）</td></tr>
+  <tr><td>2026.11</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026<span class="nw">（ARC-AGI-2）</span></a>　参加</td></tr>
+  <tr><td>2026.10</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026<span class="nw">（ARC-AGI-3）</span></a>　参加</td></tr>
+  <tr><td>2026.09</td><td><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a>　<span class="nw">30位 / 3,575チーム</span>（上位1%）</td></tr>
 </table>
 
 <p>
@@ -209,6 +210,24 @@ Python / SQL / OpenAI API / NetworkX
     try { localStorage.setItem('theme', t); } catch (e) {}
     label();
   };
+  document.querySelectorAll('.page p, .page td, .page h1, .page summary').forEach(function (el) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (n) {
+      var re = /[（(][^（）()]{1,16}[）)]/g, text = n.nodeValue, m, last = 0, frag = document.createDocumentFragment();
+      while ((m = re.exec(text))) {
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var span = document.createElement('span');
+        span.className = 'nw';
+        span.textContent = m[0];
+        frag.appendChild(span);
+        last = m.index + m[0].length;
+      }
+      if (last === 0) return;
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      n.parentNode.replaceChild(frag, n);
+    });
+  });
 </script>
 <script type="module">
   import { Parser } from 'https://cdn.jsdelivr.net/npm/budoux@0.10.2/module/parser.js';
