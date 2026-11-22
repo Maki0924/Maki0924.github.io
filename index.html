@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牧 幸芽 のページ</title>
+<meta name="description" content="牧 幸芽（近畿大学大学院 情報学研究科）のポートフォリオ。グラフ機械学習の研究、実務経験、Kaggle・ハッカソンの記録。">
+<meta property="og:title" content="牧 幸芽 のページ">
+<meta property="og:description" content="グラフ機械学習の研究、実務経験、Kaggle・ハッカソンの記録">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<script>
+  try { var t = localStorage.getItem('theme'); } catch (e) {}
+  if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+</script>
+<style>
+  :root {
+    --bg: #d9c9a9; --page: #fbf6ec; --text: #2f2a22; --line: #cbb894; --muted: #7c705d; --accent: #7a4b25;
+    color-scheme: light;
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1b19; --page: #262421; --text: #e6e2d9; --line: #3a3733; --muted: #9a958c; --accent: #c9a86a;
+    color-scheme: dark;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+    line-height: 1.9;
+  }
+  .page {
+    max-width: 38em;
+    margin: 2em auto;
+    padding: 2em 1.5em 3em;
+    background: var(--page);
+    border: 1px solid var(--line);
+  }
+  @media (max-width: 600px) { .page { margin: 0; border: none; } }
+  .lang { text-align: right; font-size: 0.9em; margin: 0 0 1em; }
+  .lang a, .lang button { display: inline-block; font: inherit; text-decoration: none; color: var(--accent); background: none;
+    border: 1px solid var(--line); padding: 0.3em 1em; margin-left: 0.4em; cursor: pointer; }
+  .photo { float: right; width: 120px; height: auto; margin: 0 0 1em 1em; border: 1px solid var(--line); padding: 4px; background: var(--page); }
+  h1 { font-size: 1.5em; font-weight: normal; margin: 0; }
+  h1 .yomi { font-size: 0.6em; color: var(--muted); margin-left: 0.4em; }
+  .sub { color: var(--muted); margin-top: 0.2em; }
+  nav { clear: both; margin: 1.5em 0 0; font-size: 0.95em; }
+  nav a { margin-right: 0.8em; }
+  h2 { font-size: 1.05em; margin: 2.5em 0 0.6em; }
+  h2::before { content: "■ "; color: var(--accent); font-size: 0.8em; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; }
+  td { vertical-align: top; padding: 0.15em 1em 0.15em 0; }
+  td:first-child { color: var(--muted); white-space: nowrap; }
+  .note { color: var(--muted); font-size: 0.9em; }
+  details.more { margin: 0 0 1em; }
+  details.more > summary { display: inline-block; cursor: pointer; color: var(--accent); font-size: 0.9em; list-style: none; }
+  details.more > summary::-webkit-details-marker { display: none; }
+  details.more > summary::before { content: "▸ "; }
+  details.more[open] > summary::before { content: "▾ "; }
+  details.more .close, details.more[open] .open { display: none; }
+  details.more[open] .close { display: inline; }
+  details.more > p:first-of-type { margin-top: 0.6em; }
+  p:has(> b.item) { margin-top: 2.6em; }
+  h2 + p:has(> b.item) { margin-top: 0; }
+  b.item::before { content: "●"; color: var(--accent); font-size: 0.7em; margin-right: 0.5em; vertical-align: 0.15em; }
+  hr { border: none; border-top: 1px dashed var(--line); margin: 2.5em 0 1em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<p class="lang"><button class="theme" type="button">Dark</button><a href="en/index.html">English</a></p>
+
+<img class="photo" src="assets/photo.jpg" alt="牧 幸芽 の写真" width="120" height="169">
+<h1>牧 幸芽<span class="yomi">（まき こうめい）</span></h1>
+<p class="sub">近畿大学大学院 情報学研究科 修士1年</p>
+
+<p>
+グラフ機械学習を用いたネットワーククラスタリングを研究しています。
+Baseconnect株式会社ではAIエンジニアとして、企業データの製造システムの精度改善やAPI開発を、株式会社AIDENではAIバックオフィスサービス「番頭」の開発をしています。
+</p>
+
+<nav>
+  <a href="#history">経歴</a>
+  <a href="#work">実務</a>
+  <a href="#research">研究</a>
+  <a href="#activities">活動</a>
+  <a href="https://github.com/Maki0924">GitHub</a>
+  <a href="https://x.com/omaeha_maki">X</a>
+</nav>
+
+<h2 id="history">経歴</h2>
+<table>
+  <tr><td>2026.11</td><td>国際会議 <a href="https://scisisis.github.io/scis-isis-2026/index.html">SCIS&amp;ISIS 2026</a>（東京・八王子）で発表</td></tr>
+  <tr><td>2026.09</td><td><a href="https://www.mathsoc.jp/publicity/newsfss2026.html">第42回ファジィシステムシンポジウム（FSS2026）</a>で優秀発表賞を受賞</td></tr>
+  <tr><td>2026.09</td><td><a href="https://aiden-ai.jp/about">株式会社AIDEN</a> で「<a href="https://aiden-ai.jp/banto/">番頭</a>」の開発に参加</td></tr>
+  <tr><td>2026.04</td><td>近畿大学大学院 情報学研究科 入学（2028年修了予定）</td></tr>
+  <tr><td>2026.02</td><td><a href="https://company.baseconnect.in/">Baseconnect株式会社</a> でインターン開始</td></tr>
+  <tr><td>2025.08</td><td>カナダへ短期留学（約1か月）</td></tr>
+  <tr><td>2025.04</td><td>近畿大学の特待生に選出</td></tr>
+  <tr><td>2024.07</td><td>TOEIC 715点取得</td></tr>
+</table>
+
+<h2 id="work">実務経験</h2>
+<p>
+<b class="item"><a href="https://company.baseconnect.in/">Baseconnect株式会社</a></b>　AIエンジニアインターン<br>
+<span class="note">2026年2月〜現在</span>
+</p>
+<p>
+Python、Ruby on Rails、SQLを使って、法人営業支援データベース「<a href="https://musubu.in/">Musubu</a>」とAI審査支援サービス「<a href="https://risk.dog/">Riskdog</a>」の開発に携わっています。
+</p>
+<details class="more">
+<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+<p>
+Musubuでは、企業情報を製造するシステムで、LLMを使った情報抽出の精度改善を担当しました。
+プロンプト、抽出結果の判定ルール、正規表現を見直し、抽出精度を改善しました。
+</p>
+<p>
+Riskdogでは、画面に表示するデータに関わるAPIの改修や実装を担当しました。
+</p>
+</details>
+
+<p>
+<b class="item"><a href="https://aiden-ai.jp/about">株式会社AIDEN</a></b><br>
+<span class="note">2026年9月〜現在</span><br>
+中小企業のバックオフィスを会話だけで動かすAIサービス「<a href="https://aiden-ai.jp/banto/">番頭（Banto）</a>」の開発に取り組んでいます。請求書の発行や支払期限の管理などを、話しかけるだけで任せられるサービスです。
+</p>
+<details class="more">
+<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+<p>
+新規機能の検討・実装・テストから、Amazon SESを使ったメール配信の運用まで、幅広く担当しています。
+主に、定期課金まわりの不具合対策、請求書や消費税の計算処理、データベースの性能改善、CIの高速化、スマホ表示の改善などに取り組みました。
+</p>
+</details>
+
+<h2 id="research">研究</h2>
+<p><b class="item">ネットワーククラスタリングの性能向上を目的としたノード埋め込みの改善</b><br>（DeepWalk with Network-Feature-Based Weighting）</p>
+<details class="more">
+<summary><span class="open">続きを読む</span><span class="close">閉じる</span></summary>
+<p>
+ネットワーク上のノードをグループ分けするクラスタリング性能を高めるため、DeepWalkのランダムウォークの遷移確率を、構造類似度や媒介中心性に応じて調整する手法を提案しました。
+</p>
+<p>
+5つのデータセットで各条件を30試行し、クラスタリング結果をAdjusted Rand Index（ARI）で評価しました。
+KarateとPolbooksでは一部の提案手法がDeepWalkを有意に上回りました。
+Footballでは同程度の性能で、CoraとCiteSeerでは有意差は確認されませんでした。
+統計評価にはMann–Whitney U検定、Holm補正、Cliff’s δを用いました。
+</p>
+<table>
+  <tr><td>2026.11</td><td>SCIS&amp;ISIS 2026（東京・八王子）フルペーパー採択・発表<br><span class="note">2026 Joint 14th International Conference on Soft Computing and Intelligent Systems and 27th International Symposium on Advanced Intelligent Systems</span></td></tr>
+  <tr><td>2026.09</td><td>第42回ファジィシステムシンポジウム（FSS2026）優秀発表賞</td></tr>
+</table>
+</details>
+
+<h2 id="activities">Kaggle・ハッカソン</h2>
+<p>
+<b class="item"><a href="https://www.kaggle.com/koumeimaki">Kaggle</a></b>
+</p>
+<table>
+  <tr><td>2026.11</td><td>Santa 2026　参加中（チーム）</td></tr>
+  <tr><td>2026.11</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2">ARC Prize 2026（ARC-AGI-2）</a>　参加（チーム）</td></tr>
+  <tr><td>2026.10</td><td><a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3">ARC Prize 2026（ARC-AGI-3）</a>　参加（チーム）</td></tr>
+  <tr><td>2026.09</td><td><a href="https://www.kaggle.com/competitions/playground-series-s6e9">Playground Series S6E9</a>　30位 / 3,575チーム（上位1%、チーム）</td></tr>
+</table>
+
+<p>
+<b class="item">ハッカソン・大会など</b>
+</p>
+<table>
+  <tr><td>2026.11</td><td><a href="https://58hackathon.connpass.com/event/405339/">58ハッカソン</a>　出場予定</td></tr>
+  <tr><td>2026.08</td><td><a href="https://www.brainpad.co.jp/news/2026/06/15/25308">Osaka Data Quest 2026</a>　出場</td></tr>
+  <tr><td>2026.06</td><td><a href="https://58hackathon.connpass.com/event/388565/">58ハッカソン</a>　GDGoC賞<br>作品：<a href="https://topaz.dev/projects/026660816091e17c20b9">ShareKeep</a> — 再配達になる荷物を、近所の人が代わりに受け取るマッチングアプリ（5人チーム）</td></tr>
+  <tr><td>2026.02</td><td><a href="https://58hackathon.connpass.com/event/375494/">58ハッカソン</a>　スタディスト賞<br>作品：<a href="https://topaz.dev/projects/22b06280a2adab88bb00">MGDA</a> — テーブルデータからグラフ化・分析までを自動で行うツール（個人参加）</td></tr>
+</table>
+
+<h2>使用可能な技術</h2>
+<p>
+Python / SQL / OpenAI API / NetworkX
+</p>
+
+<hr>
+<p class="note">最終更新 2026.11.23</p>
+
+</div>
+<script>
+  var btn = document.querySelector('.theme');
+  function label() { btn.textContent = document.documentElement.dataset.theme === 'dark' ? 'Light' : 'Dark'; }
+  label();
+  btn.onclick = function () {
+    var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t;
+    try { localStorage.setItem('theme', t); } catch (e) {}
+    label();
+  };
+</script>
+</body>
+</html>
